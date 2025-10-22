@@ -15,6 +15,8 @@ SDK: https://github.com/MeteoraAg/dlmm-sdk
 
 Discord: https://discord.com/channels/841152225564950528/864859354335412224
 
+> Visual walkthrough of DLMM liquidity bins and strategies: [docs/liquidity-strategy-visualization.md](docs/liquidity-strategy-visualization.md)
+
 ## Install
 
 1. Install deps
